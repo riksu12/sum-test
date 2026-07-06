@@ -1,6 +1,8 @@
-#include <stduio.h>
+// main.cpp
+#include <stdio.h>
+#include "sum.h"
 
 int main() {
-	printf("hello");
-	return 0;
+	int s = sum(10);
+	printf("result=%d\n", s);
 }
